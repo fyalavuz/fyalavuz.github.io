@@ -15,14 +15,15 @@
 </head>
 <body>
 <h1>Disk City Privacy Policy</h1>
-<p class="updated">Last updated: October 17, 2026 · <a href="diskcity-tr.html" hreflang="tr" lang="tr">Türkçe</a></p>
+<p class="updated">Updated December 15, 2026 · <a href="diskcity-tr.html" hreflang="tr" lang="tr">Türkçe</a></p>
 <p>Disk City is a disk space analyzer for Mac developed by PETALUMAPALMER LLC (“the developer”). This policy explains what information the app uses and where it goes.</p>
 <h2>No account, analytics, ads or tracking</h2>
 <p>Disk City has no account system and no developer-operated server. It contains no advertising, analytics, tracking or other third-party SDKs, and it does not track you across apps or websites. The Mac App Store version has no network access at all, so nothing it reads can leave your Mac through the app.</p>
-<h2>What the app reads</h2>
-<p>When you scan a disk or folder, Disk City reads the names, sizes and locations of the files and folders inside it. It does not open or read the contents of your files. The scan result is kept in memory on your Mac to draw the city and is discarded when you start a new scan or quit the app. It is never saved to disk or sent anywhere.</p>
-<h2>Folder access</h2>
-<p>macOS lets Disk City read only the folders you choose in the system folder panel. To avoid asking again, the app keeps a list of the folders you chose, as macOS security-scoped bookmarks, inside its own app container on your Mac. Deleting Disk City removes that list. Granting Full Disk Access in System Settings is optional; it lets the app see folders that macOS otherwise hides, and you can turn it off at any time in System Settings → Privacy &amp; Security → Full Disk Access.</p>
+<h2>Scanning a folder</h2>
+<p>Disk City reads file and folder metadata such as names, paths, file types, sizes, dates and file identifiers. It uses this information to show storage use and identify older installers and cache files for your review. It does not read the contents of your documents or send a file list to the developer.</p>
+<h2>What stays on your Mac</h2>
+<p>Scans are processed locally. If you choose Save snapshot in Changes, the app saves the scan date, names, folder indicators and available sizes of the items directly inside the selected folder. This local comparison record contains no copies of your files. A hash based on folder information identifies the record. You can remove it with Delete snapshot in Changes for that folder.</p>
+<p>When you grant folder access in the macOS picker, the app can remember the folder path and a security-scoped bookmark in its local container. This lets it reopen the selected location without asking you to choose it again. macOS may restrict access to some items.</p>
 <h2>Moving items to the Trash</h2>
 <p>Disk City moves an item to the Trash only after you confirm it in a dialog. Items in the Trash can be restored with Finder until you empty the Trash.</p>
 <h2>Children</h2>
